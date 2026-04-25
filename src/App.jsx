@@ -4,6 +4,7 @@ import Footer from './Footer'
 import Card from './Card'
 import Button from './Button'
 import Banner from './Banner'
+import Testimonial from './Testimonial'
 
 function App() {
   return (
@@ -23,6 +24,11 @@ function App() {
       <Button label="Click Me" size="small" style="primary" />
       <Button label="Submit" size="medium" style="secondary" />
       <Button label="Delete" size="large" style="danger" />
+      <Testimonial 
+        name="John Doe"
+        quote="This app is absolutely amazing! It changed my life completely."
+        image="https://picsum.photos/seed/john/80"
+      />
       <Footer />
     </div>
   )
